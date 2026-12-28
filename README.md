@@ -62,6 +62,7 @@ The following table compares the leading SaaS publishing APIs, optimized for rel
 - 🛡️ **[Buffer API](https://buffer.com/)**: Enterprise-grade social media management for scaling agents.
 - 🦅 **[Hootsuite](https://www.hootsuite.com/)**: Comprehensive platform for large-scale enterprise social operations.
 - ⚡ **[Xquik](https://xquik.com/)**: X automation API with REST endpoints, webhooks, and MCP tools for agent publishing workflows.
+- 📅 **[Sofia MCP](https://docs.sofia-post.com/en/developers/mcp)**: Agents can check the calendar and schedule approved social posts over OAuth. The free plan includes four posts per network per month.
 - 🔗 **[Blotato](https://blotato.com/) / [Postproxy](https://postproxy.com/)**: Middleware layers designed specifically to consolidate social API costs for high-volume agents.
 
 ---
