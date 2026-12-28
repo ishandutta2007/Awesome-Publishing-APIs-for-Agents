@@ -57,6 +57,7 @@ The following table compares the leading SaaS publishing APIs, optimized for rel
 | **[Zernio](https://zernio.com/)** | ~$1M ARR | $6/account+ | **First 2 Accounts FREE** |
 | **[SocialAPI.ai](https://socialapi.ai/)** | Early Stage | $29/mo+ | 10 posts/mo |
 | **[Publora](https://publora.com/)** | Early Stage | $15/mo+ | 15 posts/mo |
+| **[Overdrive Lab Agent](https://overdrivelab.com/agents)** | Not disclosed | $24.99 USD per brand per month | 7-day trial (card required) |
 
 ### ⚡ Advanced & Specialized Platforms
 - 🛡️ **[Buffer API](https://buffer.com/)**: Enterprise-grade social media management for scaling agents.
